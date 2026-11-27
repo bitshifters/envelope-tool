@@ -5,7 +5,7 @@ A static web app (Vite + TypeScript) for editing, visualising and auditioning BB
 | | |
 |---|---|
 | GitHub | https://github.com/bitshifters/envelope-tool (public) |
-| Local path | D:\beeb\mine\envelope-tool (moved from OneDrive\BEEB\Projects\envelope-tool on 2026-11-22) |
+| Local path | D:\bitshifters\envelope-tool (moved from OneDrive\BEEB\Projects\envelope-tool on 2026-11-22) |
 | Branch | main (only branch) |
 | Last commit | 2026-05-12: Add debugging traces and notes. |
 
@@ -32,4 +32,4 @@ A static web app (Vite + TypeScript) for editing, visualising and auditioning BB
 
 ## See also
 - README.md (features, development), CLAUDE.md.
-- D:\beeb\mine\bitshifters.github.io (the group site).
+- D:\bitshifters\bitshifters.github.io (the group site).
